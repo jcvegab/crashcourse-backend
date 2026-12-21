@@ -98,8 +98,8 @@ requires-dist = [
     { name = "graphql-core", specifier = "==3.3.2" },
     { name = "gunicorn", specifier = "==27.0.1" },
     { name = "psycopg", specifier = ">=3.2.4" },
-    { name = "strawberry-graphql", specifier = "==0.345.1" },
-    { name = "strawberry-graphql-django", specifier = "==0.99.2" },
+    { name = "strawberry-graphql", specifier = "==0.345.4" },
+    { name = "strawberry-graphql-django", specifier = "==0.99.4" },
     { name = "whitenoise", extras = ["brotli"], specifier = ">=6.8.2" },
 ]
 
@@ -334,7 +334,7 @@ wheels = [
 
 [[package]]
 name = "strawberry-graphql"
-version = "0.345.1"
+version = "0.345.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cross-web" },
@@ -343,23 +343,23 @@ dependencies = [
     { name = "python-dateutil" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/48/de/e28cf3c6fa234edcf4aa33ff8d8bf60e069412b05ed2164b1c7645143a8b/strawberry_graphql-0.345.1.tar.gz", hash = "sha256:48dd7ccfce5f53ecbc6bf08b29cdd1c501ce359b831c56904d2dda9419470c49", size = 308230, upload-time = "2026-12-06T13:58:05.769Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/97/e0/3a26ccb3e742502ab0aff05c789a4b4ce9feaaf41214647703a86eed9ace/strawberry_graphql-0.345.4.tar.gz", hash = "sha256:5780a2d4202a82871736bd974b4b1471a35451495544f408fcf37e76ff803823", size = 308500, upload-time = "2026-12-13T15:28:31.073Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/32/42/254af44707ad3a221077e80da4bc1dc3a17204d97279520686d0bcdfb171/strawberry_graphql-0.345.1-py3-none-any.whl", hash = "sha256:5f6fcc28dc80ec74634b86b4b1a7f76c50793c9711fe37b0a33b4488a6947bb0", size = 406535, upload-time = "2026-12-06T13:58:03.836Z" },
+    { url = "https://files.pythonhosted.org/packages/57/f6/916b0a4e589ebf97a9cb8f3e8452836f1d4c7846ac1f4b386d8b26ccb3f1/strawberry_graphql-0.345.4-py3-none-any.whl", hash = "sha256:5d808f7a65be1488feb465c24759a32169e63bbb774ecd52c276b9df7f5226ff", size = 406783, upload-time = "2026-12-13T15:28:29.226Z" },
 ]
 
 [[package]]
 name = "strawberry-graphql-django"
-version = "0.99.2"
+version = "0.99.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
     { name = "django" },
     { name = "strawberry-graphql" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/79/f1/4bf7115ae0a96b0bfc51c81cc0dd66a295353c839c454b23e85cd11548a8/strawberry_graphql_django-0.99.2.tar.gz", hash = "sha256:bb46f3bad187ad60b5051104690efd6c851822691c1009707b4e7ec561cdaf54", size = 100884, upload-time = "2026-12-07T17:46:49.552Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4a/e2/51c87046a2801cda7bd8e7085c424a04e54176b666ddb20429f2cd369afd/strawberry_graphql_django-0.99.4.tar.gz", hash = "sha256:3b341fa24681d4ab070e394fd76ca065ff1c2c9fd34c2a4b2bc24ef94e5f9f9f", size = 101051, upload-time = "2026-12-14T17:55:30.655Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f5/cc/14a3eaee8f82962fd712f01ef77059a97d009d9933fa8df8653258045295/strawberry_graphql_django-0.99.2-py3-none-any.whl", hash = "sha256:5b68bfd6e12c8f895ce8c9a0001ef8801cbb8ff778ec03b2fa1707cd4518a82a", size = 124715, upload-time = "2026-12-07T17:46:48.328Z" },
+    { url = "https://files.pythonhosted.org/packages/e7/a9/e75cda1d66e72d4bb95a4f6a9450b7ba765155c101ebf110275c62973b73/strawberry_graphql_django-0.99.4-py3-none-any.whl", hash = "sha256:4570c81a5e69746195406aad6516bb89c27e81bb9d62f7b4a8a9310c4e1fac1f", size = 124889, upload-time = "2026-12-14T17:55:29.479Z" },
 ]
 
 [[package]]
