@@ -28,7 +28,7 @@ classifiers = [
 ]
 dependencies = [
     "django==6.1.4",
-    "strawberry-graphql==0.345.4",
+    "strawberry-graphql==0.348.0",
     "strawberry-graphql-django==0.99.4",
     "django-cors-headers>=4.6.0",
     "django-environ==0.14.0",
